@@ -1,4 +1,3 @@
-# Sprint Report: Matthew Perry - P12213188
 ### Date: 13/05/2018
 
 ## Reflection:
