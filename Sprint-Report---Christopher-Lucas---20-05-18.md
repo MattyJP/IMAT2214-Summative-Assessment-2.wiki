@@ -10,5 +10,5 @@ Score: 4/5
 ### Evaluation of team members
 Matthew has done some brilliant work this week and has taken a lead position. We will be discussing how to take the project further and gain the best marks possible.
 Matthew Perry: 5/5
-Marek hasn't made any effort to communicate with either of the team therefore i cannot give him a mark ashe hasnt made any contribution. 
+- Marek hasn't made any effort to communicate with either of the team therefore i cannot give him a mark as he hasn't made any contribution. 
 Marek Jawulski: 0/5
