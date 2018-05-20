@@ -16,7 +16,7 @@ I am also confident that we will agree on a viable third graph to add to the das
 5/5
 ### Evaluation of team members:
 Chris - 3/5
-Chris has begun work on the project and has not only taken on elements of the project to work on, but has tested and provided feedback for my own work.
+Chris has begun work on the project and has not only taken on elements of the project to work on, but has tested and provided feedback for my own work, despite only starting Saturday.
 
 Marek - 0/5
 Marek has yet to begin.
