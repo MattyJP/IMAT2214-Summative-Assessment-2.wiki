@@ -8,7 +8,7 @@ I have worked through the second half of LAB 10 and completed the basics. Data f
 Score: 4/5
 - While i feel ive made a significant contribution this week, the time taken to get the understanding has slowed down my ability to work in the project as i would have rather not gone into it without knowing how the project will be built. 
 ### Evaluation of team members
-Matthew has done some brilliant work this week and has taken a lead position. We will be discussing how to take the project further and gain the best marks possible.
-Matthew Perry: 5/5
+- Matthew has done some brilliant work this week and has taken a lead position. We will be discussing how to take the project further and gain the best marks possible.
+**- Matthew Perry: 5/5**
 - Marek hasn't made any effort to communicate with either of the team therefore i cannot give him a mark as he hasn't made any contribution. 
-Marek Jawulski: 0/5
+**- Marek Jawulski: 0/5**
