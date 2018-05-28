@@ -11,7 +11,7 @@ I have taken an approach to a task that didn't work and proved unnecessary, rest
 Although ive worked hard this week i have struggled with some debugging and i feel like i haven't earnt top marks
 **Score: 4/5**
 ### Team Member's Evaluation:
-Matthew has taken a step back this week to allow me and marek to work on the project. Although he took a step back he helping with issues whenever he could. including adding additional features to the third chart. 
+- Matthew has taken a step back this week to allow me and marek to work on the project. Although he took a step back he helping with issues whenever he could. including adding additional features to the third chart. 
 **Score: 4/5**
-Marek has been catching up this week and has developed the page design and logo. 
+- Marek has been catching up this week and has developed the page design and logo. 
 **Score: 2/5**
